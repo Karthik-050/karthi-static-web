@@ -1,11 +1,555 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="UTF-8">
-    <title>My AWS Project</title>
-  </head>
-  <body>
-    <h1>Deploy with github Actions</h1>
-    <p>My first cloud project.</p>
-  </body>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KARTHIKEYAN E — Cloud, DevOps, Cybersecurity &amp; AI/ML</title>
+  <meta name="description" content="Portfolio of Karthikeyan E — Aspiring Technology Entrepreneur focused on Cloud Computing, DevOps Engineering, Cybersecurity, DevSecOps, and AI/ML.">
+  <meta property="og:title" content="KARTHIKEYAN E — Technology Portfolio">
+  <meta property="og:description" content="Building secure, scalable, and intelligent software solutions through cloud infrastructure, DevOps automation, cybersecurity, and artificial intelligence.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#090d12">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1017'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%2322d3ee' stroke-opacity='0.45' stroke-width='2'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-weight='700' font-size='26' fill='%2322d3ee'%3EKE%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Karthikeyan E home">
+        <span class="brand-mark">KE</span>
+        <span class="brand-cursor" aria-hidden="true">_</span>
+        <span class="brand-text">KARTHIKEYAN E</span>
+      </a>
+
+      <nav class="nav-links" id="nav-menu" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#focus" class="nav-link">Career Focus</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch color theme" title="Toggle light/dark theme">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+          <svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="about">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>ASPIRING TECHNOLOGY ENTREPRENEUR</span>
+          </div>
+
+          <h1 class="hero-title">
+            KARTHIKEYAN <span class="accent-text">E</span>
+          </h1>
+
+          <p class="hero-domains" aria-label="Core domains">
+            <span>CLOUD COMPUTING</span>
+            <span class="sep" aria-hidden="true">|</span>
+            <span>DEVOPS</span>
+            <span class="sep" aria-hidden="true">|</span>
+            <span>CYBERSECURITY</span>
+            <span class="sep" aria-hidden="true">|</span>
+            <span>AI/ML</span>
+          </p>
+
+          <p class="hero-summary">
+            A technology enthusiast focused on building secure, scalable, and intelligent software solutions through cloud infrastructure, DevOps automation, cybersecurity, and artificial intelligence.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">
+              <span>View Projects</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a class="btn btn-ghost" href="#skills">Explore Technical Skills</a>
+          </div>
+        </div>
+
+        <!-- Interactive Terminal -->
+        <aside class="terminal-card reveal" aria-label="Interactive profile terminal">
+          <div class="terminal-header">
+            <div class="terminal-dots" aria-hidden="true">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <span class="terminal-title">karthikeyan@cloud: ~</span>
+            <span class="terminal-badge">BASH</span>
+          </div>
+
+          <div class="terminal-body" id="terminal-output" role="log" aria-live="polite">
+            <div class="term-entry">
+              <p class="term-line"><span class="prompt">$</span> whoami</p>
+              <p class="term-out">Karthikeyan E — Aspiring Technology Entrepreneur</p>
+            </div>
+            <div class="term-entry">
+              <p class="term-line"><span class="prompt">$</span> cat focus.txt</p>
+              <p class="term-out">Cloud Engineering | DevOps Engineering | Cybersecurity | DevSecOps | AI/ML</p>
+            </div>
+            <div class="term-entry">
+              <p class="term-line"><span class="prompt">$</span> echo $MISSION</p>
+              <p class="term-out term-accent">"Building technology. Securing systems. Creating intelligent solutions."</p>
+            </div>
+          </div>
+
+          <div class="terminal-quick" aria-label="Quick terminal commands">
+            <button type="button" class="cmd-chip" data-cmd="skills">skills</button>
+            <button type="button" class="cmd-chip" data-cmd="projects">projects</button>
+            <button type="button" class="cmd-chip" data-cmd="focus">focus</button>
+            <button type="button" class="cmd-chip" data-cmd="help">help</button>
+            <button type="button" class="cmd-chip" data-cmd="clear">clear</button>
+          </div>
+
+          <form class="terminal-form" id="terminal-form" autocomplete="off">
+            <label class="sr-only" for="terminal-input">Enter a terminal command</label>
+            <span class="prompt" aria-hidden="true">$</span>
+            <input id="terminal-input" type="text" placeholder="Type a command (try: help)" spellcheck="false">
+          </form>
+        </aside>
+      </div>
+
+      <!-- Summary Strip -->
+      <div class="container">
+        <div class="metrics-strip reveal" aria-label="Profile overview">
+          <div class="metric-item">
+            <span class="metric-value">04</span>
+            <span class="metric-label">Core Skill Domains</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">23</span>
+            <span class="metric-label">Listed Technologies &amp; Skills</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">06</span>
+            <span class="metric-label">Practical Projects</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">05</span>
+            <span class="metric-label">Career Focus Tracks</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">01 // CAPABILITIES</p>
+            <h2 class="section-title">Technical Skills</h2>
+          </div>
+          <p class="section-desc">
+            Hands-on foundations across cloud infrastructure, automated delivery pipelines, offensive &amp; defensive security, and full-stack intelligent development.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter technical skills by domain">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-skill-filter="all">All Domains</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="cloud">Cloud Computing</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="devops">DevOps Engineering</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="security">Cybersecurity</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="dev">Programming &amp; Dev</button>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Cloud Computing -->
+          <article class="skill-card reveal" data-skill-category="cloud">
+            <div class="skill-card-head">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17.5 19H7a5 5 0 0 1-.5-9.97A6 6 0 0 1 18 10a4 4 0 0 1-.5 9z"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="card-index">DOMAIN 01</span>
+                <h3 class="card-title">Cloud Computing</h3>
+              </div>
+              <span class="card-count">04</span>
+            </div>
+            <ul class="skill-list">
+              <li><span class="skill-bullet"></span>AWS (EC2, Security Groups, Elastic IP)</li>
+              <li><span class="skill-bullet"></span>Linux Server Management</li>
+              <li><span class="skill-bullet"></span>SSH and AWS CLI</li>
+              <li><span class="skill-bullet"></span>Apache / Nginx Hosting</li>
+            </ul>
+          </article>
+
+          <!-- DevOps Engineering -->
+          <article class="skill-card reveal" data-skill-category="devops">
+            <div class="skill-card-head">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="card-index">DOMAIN 02</span>
+                <h3 class="card-title">DevOps Engineering</h3>
+              </div>
+              <span class="card-count">06</span>
+            </div>
+            <ul class="skill-list">
+              <li><span class="skill-bullet"></span>Docker &amp; Docker Compose</li>
+              <li><span class="skill-bullet"></span>Jenkins CI/CD</li>
+              <li><span class="skill-bullet"></span>Git &amp; GitHub</li>
+              <li><span class="skill-bullet"></span>Maven</li>
+              <li><span class="skill-bullet"></span>Ansible</li>
+              <li><span class="skill-bullet"></span>Prometheus &amp; Grafana</li>
+            </ul>
+          </article>
+
+          <!-- Cybersecurity -->
+          <article class="skill-card reveal" data-skill-category="security">
+            <div class="skill-card-head">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="card-index">DOMAIN 03</span>
+                <h3 class="card-title">Cybersecurity</h3>
+              </div>
+              <span class="card-count">08</span>
+            </div>
+            <ul class="skill-list skill-list-compact">
+              <li><span class="skill-bullet"></span>Kali Linux</li>
+              <li><span class="skill-bullet"></span>Network Scanning (Nmap)</li>
+              <li><span class="skill-bullet"></span>Metasploit</li>
+              <li><span class="skill-bullet"></span>VAPT</li>
+              <li><span class="skill-bullet"></span>Wireshark</li>
+              <li><span class="skill-bullet"></span>Gobuster, Nikto, Hydra</li>
+              <li><span class="skill-bullet"></span>Digital Forensics</li>
+              <li><span class="skill-bullet"></span>Ghidra &amp; Reverse Engineering</li>
+            </ul>
+          </article>
+
+          <!-- Programming & Development -->
+          <article class="skill-card reveal" data-skill-category="dev">
+            <div class="skill-card-head">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <span class="card-index">DOMAIN 04</span>
+                <h3 class="card-title">Programming &amp; Development</h3>
+              </div>
+              <span class="card-count">05</span>
+            </div>
+            <ul class="skill-list">
+              <li><span class="skill-bullet"></span>Python</li>
+              <li><span class="skill-bullet"></span>Flask &amp; FastAPI</li>
+              <li><span class="skill-bullet"></span>JavaScript, HTML &amp; CSS</li>
+              <li><span class="skill-bullet"></span>MySQL &amp; MongoDB</li>
+              <li><span class="skill-bullet"></span>Machine Learning</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Practical Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">02 // APPLIED WORK</p>
+            <h2 class="section-title">Practical Projects</h2>
+          </div>
+          <p class="section-desc">
+            Hands-on builds connecting cloud deployment, containerization, security operations, web platforms, and applied machine learning. Select any project to inspect details.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-project-filter="all">All Projects</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-project-filter="cloud-devops">Cloud &amp; DevOps</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-project-filter="security">Cybersecurity</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-project-filter="ai-app">AI / ML &amp; Apps</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal" data-project-id="exam-monitoring" data-project-category="ai-app">
+            <div class="project-top">
+              <span class="project-num">PRJ-01</span>
+              <span class="tag">AI / ML</span>
+            </div>
+            <h3 class="project-title">ML-Based Exam Monitoring &amp; Plagiarism Detection</h3>
+            <p class="project-summary">
+              Applies machine learning techniques to support automated assessment monitoring and detect potential plagiarism across submissions.
+            </p>
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Machine Learning</span>
+              <span>Web Backend</span>
+            </div>
+            <button type="button" class="project-link" data-open-project="exam-monitoring">
+              <span>Inspect Overview</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <article class="project-card reveal" data-project-id="soc-lab" data-project-category="security">
+            <div class="project-top">
+              <span class="project-num">PRJ-02</span>
+              <span class="tag">Cybersecurity</span>
+            </div>
+            <h3 class="project-title">SOC Security Lab</h3>
+            <p class="project-summary">
+              A hands-on security operations lab environment built to practice network analysis, vulnerability assessment, and incident investigation workflows.
+            </p>
+            <div class="project-tags">
+              <span>Kali Linux</span>
+              <span>Wireshark</span>
+              <span>Nmap</span>
+            </div>
+            <button type="button" class="project-link" data-open-project="soc-lab">
+              <span>Inspect Overview</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <article class="project-card reveal" data-project-id="aws-ec2" data-project-category="cloud-devops">
+            <div class="project-top">
+              <span class="project-num">PRJ-03</span>
+              <span class="tag">Cloud Computing</span>
+            </div>
+            <h3 class="project-title">AWS EC2 Website Deployment</h3>
+            <p class="project-summary">
+              End-to-end hosting of a web application on AWS EC2 with Linux administration, firewall rules via Security Groups, Elastic IP, and Apache/Nginx configuration.
+            </p>
+            <div class="project-tags">
+              <span>AWS EC2</span>
+              <span>Linux</span>
+              <span>Apache / Nginx</span>
+            </div>
+            <button type="button" class="project-link" data-open-project="aws-ec2">
+              <span>Inspect Overview</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <article class="project-card reveal" data-project-id="docker-apps" data-project-category="cloud-devops">
+            <div class="project-top">
+              <span class="project-num">PRJ-04</span>
+              <span class="tag">DevOps</span>
+            </div>
+            <h3 class="project-title">Dockerized Applications</h3>
+            <p class="project-summary">
+              Containerized application setups using Docker and Docker Compose to streamline reproducible builds, isolated environments, and multi-service deployment.
+            </p>
+            <div class="project-tags">
+              <span>Docker</span>
+              <span>Compose</span>
+              <span>CI/CD Ready</span>
+            </div>
+            <button type="button" class="project-link" data-open-project="docker-apps">
+              <span>Inspect Overview</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <article class="project-card reveal" data-project-id="women-safety" data-project-category="ai-app">
+            <div class="project-top">
+              <span class="project-num">PRJ-05</span>
+              <span class="tag">Impact App</span>
+            </div>
+            <h3 class="project-title">Women Safety SOS System</h3>
+            <p class="project-summary">
+              An emergency alert system designed to improve personal safety through fast SOS triggering and reliable backend request handling.
+            </p>
+            <div class="project-tags">
+              <span>Python</span>
+              <span>FastAPI / Flask</span>
+              <span>Web Interface</span>
+            </div>
+            <button type="button" class="project-link" data-open-project="women-safety">
+              <span>Inspect Overview</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <article class="project-card reveal" data-project-id="ai-agent" data-project-category="ai-app">
+            <div class="project-top">
+              <span class="project-num">PRJ-06</span>
+              <span class="tag">AI Agent</span>
+            </div>
+            <h3 class="project-title">Personal AI Agent</h3>
+            <p class="project-summary">
+              A personal intelligent assistant built to automate workflows, assist with everyday technical tasks, and explore practical AI integration.
+            </p>
+            <div class="project-tags">
+              <span>Python</span>
+              <span>AI / ML</span>
+              <span>Automation</span>
+            </div>
+            <button type="button" class="project-link" data-open-project="ai-agent">
+              <span>Inspect Overview</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Focus Section -->
+    <section class="section" id="focus">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">03 // DIRECTION</p>
+            <h2 class="section-title">Career Focus</h2>
+          </div>
+          <p class="section-desc">
+            Targeting engineering roles and entrepreneurial initiatives where infrastructure reliability, security by design, and intelligent software intersect.
+          </p>
+        </div>
+
+        <div class="focus-grid reveal">
+          <div class="focus-card">
+            <span class="focus-index">01</span>
+            <h3>Cloud Engineering</h3>
+            <p>Designing resilient compute, networking, and hosting environments on cloud infrastructure.</p>
+          </div>
+          <div class="focus-card">
+            <span class="focus-index">02</span>
+            <h3>DevOps Engineering</h3>
+            <p>Automating builds, container workflows, configuration management, and observability stacks.</p>
+          </div>
+          <div class="focus-card">
+            <span class="focus-index">03</span>
+            <h3>Cybersecurity</h3>
+            <p>Assessing vulnerabilities, analyzing network traffic, and strengthening system defenses.</p>
+          </div>
+          <div class="focus-card">
+            <span class="focus-index">04</span>
+            <h3>DevSecOps</h3>
+            <p>Embedding security checks and operational discipline directly into CI/CD pipelines.</p>
+          </div>
+          <div class="focus-card focus-card-wide">
+            <span class="focus-index">05</span>
+            <h3>AI / ML</h3>
+            <p>Building data-driven software solutions and intelligent agents that solve real-world problems.</p>
+          </div>
+        </div>
+
+        <blockquote class="mantra-banner reveal">
+          <p class="mantra-eyebrow">GUIDING PRINCIPLE</p>
+          <p class="mantra-quote">
+            “Building technology. Securing systems. Creating intelligent solutions.”
+          </p>
+          <footer class="mantra-author">— KARTHIKEYAN E</footer>
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">KE</span>
+        <div>
+          <p class="footer-name">KARTHIKEYAN E</p>
+          <p class="footer-sub">Cloud Computing &middot; DevOps &middot; Cybersecurity &middot; AI/ML</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#focus">Career Focus</a>
+      </div>
+
+      <a class="back-to-top" href="#top" aria-label="Back to top">
+        <span>Top</span>
+        <span aria-hidden="true">&uarr;</span>
+      </a>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Karthikeyan E. Static portfolio deployed on AWS.</p>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-desc">
+      <div class="modal-head">
+        <div>
+          <span class="project-num" id="modal-num">PRJ-01</span>
+          <span class="tag" id="modal-category">AI / ML</span>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Close project details">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-desc" id="modal-desc"></p>
+
+      <div class="modal-section">
+        <h4 class="modal-label">Key Focus Areas</h4>
+        <ul class="modal-list" id="modal-points"></ul>
+      </div>
+
+      <div class="modal-section">
+        <h4 class="modal-label">Relevant Stack</h4>
+        <div class="project-tags" id="modal-stack"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
 </html>
